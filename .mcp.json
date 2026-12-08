@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "jira": {
+      "type": "stdio",
+      "description": "Jira (codeforcevibes.atlassian.net) via mcp-atlassian. Credentials live in ~/.config/mcp-atlassian/jira.env, not in this repo.",
+      "command": "/usr/local/bin/uvx",
+      "args": [
+        "mcp-atlassian@0.24.8",
+        "--env-file",
+        "/home/codebuilder/.config/mcp-atlassian/jira.env"
+      ],
+      "timeout": 60000
+    },
+    "figma": {
+      "type": "http",
+      "url": "https://mcp.figma.com/mcp"
+    }
+  }
+}
