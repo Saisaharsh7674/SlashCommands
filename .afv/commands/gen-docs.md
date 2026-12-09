@@ -208,7 +208,7 @@ summary. Don't invent scope you can't ground in the code or the requirement.
 |---|---|
 | Title | Jira `summary` |
 | Developer | Jira `assignee`, else `git config user.name` |
-| Reviewer | `GeddiViswanathan Duvaragan` |
+| Reviewer | `Khushi Chauhan` |
 | Date | today |
 | Brief description | derived from the requirement |
 | Executive summary | what will change and why (from B2) |
